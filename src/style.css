@@ -1,0 +1,76 @@
+body {
+    background-color: #ffffff;
+}
+
+
+
+.btn1 {
+    padding: 7px 25px;
+    border-radius: 30px;
+    background-color: #48B1FB;
+    font-weight: 700px;
+    font-size: 15px;
+    line-height: 28.8px;
+    color: #ffffff;
+    font-family: "Quicksand", sans-serif;
+    border: none;
+}
+
+.second-ul {
+    gap: 20px;
+    margin-left: 40px;
+}
+
+#banner-part {
+    background-image: url(/image/Section.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#banner-part h1 {
+    margin: 15px 0px 19.41px 0px;
+    font-weight: 700px;
+    line-height: 110.4px;
+    letter-spacing: -4.8px;
+    font-size: 96px;
+    font-family: "Quicksand", sans-serif;
+}
+
+#banner-part .capsule {
+    margin-top: 103px;
+}
+
+#banner-part .capsule span {
+    color: #48B1FB;
+}
+
+#banner-part p{
+    margin-bottom: 0px;
+    font-weight: 400px;
+    letter-spacing: -0.2px;
+    line-height: 32px;
+    font-size: 17px;
+    max-width: 502px;
+    font-family: "Open Sans", sans-serif;
+}
+
+#banner-part button{
+    margin: 35px 0px 58px 0px;
+}
+
+
+.capsule {
+    padding: 1px 14px 4px 14px;
+    background-color: rgb(72, 177, 251, 0.1);
+    border-radius: 30px;
+}
+
+.capsule span {
+    font-size: 12px;
+    font-weight: 600px;
+    line-height: 18px;
+    letter-spacing: 1px;
+    font-family: "Open Sans", sans-serif;
+}
+
